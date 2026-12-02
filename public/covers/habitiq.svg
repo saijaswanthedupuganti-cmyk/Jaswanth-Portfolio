@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" fill="none">
+  <defs>
+    <linearGradient id="bg-hab" x1="0" y1="0" x2="1200" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7F9FC"/>
+      <stop offset="55%" stop-color="#EBF2FA"/>
+      <stop offset="100%" stop-color="#DAE6F6"/>
+    </linearGradient>
+    <radialGradient id="glow-hab" cx="620" cy="450" r="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2270C9" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2270C9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow-lg" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="26" stdDeviation="28" flood-color="#111827" flood-opacity="0.14"/>
+    </filter>
+    <filter id="shadow-md" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#111827" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <!-- Studio backdrop -->
+  <rect width="1200" height="900" fill="url(#bg-hab)"/>
+  <rect width="1200" height="900" fill="url(#glow-hab)"/>
+
+  <!-- Subtle architectural circles -->
+  <circle cx="620" cy="460" r="340" stroke="#2270C9" stroke-opacity="0.10" stroke-width="1.5"/>
+  <circle cx="620" cy="460" r="260" stroke="#111827" stroke-opacity="0.06" stroke-width="1" stroke-dasharray="6 8"/>
+
+  <!-- Left floating Split-Bill Card -->
+  <g filter="url(#shadow-md)" transform="translate(155, 360) rotate(-4)">
+    <rect width="310" height="220" rx="22" fill="#FFFFFF" stroke="#111827" stroke-opacity="0.08"/>
+    <rect x="26" y="28" width="84" height="10" rx="5" fill="#111827" fill-opacity="0.15"/>
+    <rect x="26" y="54" width="140" height="22" rx="6" fill="#111827"/>
+    <rect x="210" y="26" width="74" height="26" rx="13" fill="#2270C9" fill-opacity="0.12"/>
+    <circle cx="226" cy="39" r="4" fill="#2270C9"/>
+    <rect x="236" y="35" width="36" height="8" rx="4" fill="#2270C9"/>
+    <!-- Bar rows -->
+    <rect x="26" y="106" width="258" height="14" rx="7" fill="#E9EFF7"/>
+    <rect x="26" y="106" width="186" height="14" rx="7" fill="#2270C9"/>
+    <rect x="26" y="136" width="258" height="14" rx="7" fill="#E9EFF7"/>
+    <rect x="26" y="136" width="124" height="14" rx="7" fill="#60A5FA"/>
+    <rect x="26" y="166" width="258" height="14" rx="7" fill="#E9EFF7"/>
+    <rect x="26" y="166" width="212" height="14" rx="7" fill="#18559C"/>
+  </g>
+
+  <!-- Center Smartphone Frame -->
+  <g filter="url(#shadow-lg)" transform="translate(465, 165)">
+    <rect width="310" height="590" rx="44" fill="#111827"/>
+    <rect x="12" y="12" width="286" height="566" rx="34" fill="#FFFFFF"/>
+    <!-- Dynamic island pill -->
+    <rect x="115" y="26" width="80" height="18" rx="9" fill="#111827"/>
+
+    <!-- Header bars -->
+    <rect x="34" y="68" width="96" height="10" rx="5" fill="#2270C9" fill-opacity="0.28"/>
+    <rect x="34" y="88" width="160" height="16" rx="8" fill="#111827"/>
+    <circle cx="258" cy="88" r="16" fill="#E9EFF7"/>
+    <circle cx="258" cy="88" r="6" fill="#2270C9"/>
+
+    <!-- Circular Duty Rotation Ring -->
+    <circle cx="155" cy="235" r="88" stroke="#E9EFF7" stroke-width="18"/>
+    <path d="M 155 147 A 88 88 0 1 1 79 279" stroke="#2270C9" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="155" cy="235" r="54" fill="#F7F9FC"/>
+    <rect x="125" y="224" width="60" height="12" rx="6" fill="#111827"/>
+    <rect x="135" y="244" width="40" height="8" rx="4" fill="#5B6575" fill-opacity="0.45"/>
+
+    <!-- 4 Member Nodes on Ring -->
+    <circle cx="155" cy="147" r="18" fill="#FFFFFF" stroke="#2270C9" stroke-width="3"/>
+    <circle cx="155" cy="147" r="7" fill="#2270C9"/>
+    <circle cx="243" cy="235" r="16" fill="#FFFFFF" stroke="#111827" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="243" cy="235" r="6" fill="#111827"/>
+    <circle cx="155" cy="323" r="16" fill="#FFFFFF" stroke="#111827" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="155" cy="323" r="6" fill="#60A5FA"/>
+    <circle cx="67" cy="235" r="16" fill="#FFFFFF" stroke="#111827" stroke-opacity="0.2" stroke-width="2"/>
+    <circle cx="67" cy="235" r="6" fill="#94A3B8"/>
+
+    <!-- Task Queue Rows -->
+    <g transform="translate(34, 362)">
+      <rect width="242" height="54" rx="14" fill="#F7F9FC" stroke="#111827" stroke-opacity="0.06"/>
+      <circle cx="28" cy="27" r="10" fill="#2270C9"/>
+      <rect x="52" y="18" width="110" height="8" rx="4" fill="#111827"/>
+      <rect x="52" y="32" width="70" height="6" rx="3" fill="#5B6575" fill-opacity="0.4"/>
+      <rect x="190" y="18" width="36" height="18" rx="9" fill="#2270C9" fill-opacity="0.14"/>
+
+      <rect y="68" width="242" height="54" rx="14" fill="#F7F9FC" stroke="#111827" stroke-opacity="0.06"/>
+      <circle cx="28" cy="95" r="10" fill="#E9EFF7" stroke="#2270C9" stroke-width="2"/>
+      <rect x="52" y="86" width="124" height="8" rx="4" fill="#111827" fill-opacity="0.8"/>
+      <rect x="52" y="100" width="84" height="6" rx="3" fill="#5B6575" fill-opacity="0.4"/>
+
+      <rect y="136" width="242" height="54" rx="14" fill="#F7F9FC" stroke="#111827" stroke-opacity="0.06"/>
+      <circle cx="28" cy="163" r="10" fill="#E9EFF7"/>
+      <rect x="52" y="154" width="96" height="8" rx="4" fill="#111827" fill-opacity="0.6"/>
+      <rect x="52" y="168" width="60" height="6" rx="3" fill="#5B6575" fill-opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- Right Floating Sync Badge Card (kept clear of bottom-right notch) -->
+  <g filter="url(#shadow-md)" transform="translate(805, 250) rotate(4)">
+    <rect width="230" height="142" rx="20" fill="#18559C"/>
+    <circle cx="42" cy="40" r="14" fill="#FFFFFF" fill-opacity="0.18"/>
+    <circle cx="42" cy="40" r="5" fill="#34D399"/>
+    <rect x="70" y="34" width="110" height="12" rx="6" fill="#FFFFFF"/>
+    <rect x="28" y="76" width="174" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.3"/>
+    <rect x="28" y="98" width="132" height="10" rx="5" fill="#93C5FD"/>
+  </g>
+</svg>
